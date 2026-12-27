@@ -1,5 +1,11 @@
 ![Vault Heist project banner](docs/project-banner.svg)
 
+## Project preview
+
+![Vault Heist portfolio illustration](https://github.com/muhammadzaid-ses/Portfolio-Website/raw/HEAD/src/art/cover-vault-heist.webp)
+
+*Project illustration from my portfolio; not a runtime screenshot.*
+
 # Vault Heist: The Living Vault
 
 A GUI puzzle-strategy game that teaches binary trees, BSTs, AVL trees, Max Heaps and Heap Sort.
