@@ -1,16 +1,39 @@
 ![Vault Heist project banner](docs/project-banner.svg)
 
-## Project preview
-
-![Vault Heist portfolio illustration](https://github.com/muhammadzaid-ses/Portfolio-Website/raw/HEAD/src/art/cover-vault-heist.webp)
-
-*Project illustration from my portfolio; not a runtime screenshot.*
-
 # Vault Heist: The Living Vault
 
 A GUI puzzle-strategy game that teaches binary trees, BSTs, AVL trees, Max Heaps and Heap Sort.
 You are a thief; the vault is a tree; every room you enter raises the alarm. All data structures
 are implemented **from scratch** (no STL containers, no library trees / priority queues).
+
+## Project screens
+
+The first four rooms in Guard Patrol turn green as I follow the preorder traversal. Which room comes next?
+
+**Guard Patrol**
+
+[![Four correct moves in preorder. The next room is 69.](docs/screens/play.webp)](docs/screens/play.webp)
+
+<details>
+<summary>View main menu · campaign map · sandbox</summary>
+
+**Main menu**
+
+[![The opening menu offers a campaign, daily puzzles and a free-play sandbox.](docs/screens/menu.webp)](docs/screens/menu.webp)
+
+**Campaign map**
+
+[![The first of 20 levels is open. Each act introduces a different tree structure.](docs/screens/map.webp)](docs/screens/map.webp)
+
+**Sandbox**
+
+[![A randomly generated binary search tree with 12 nodes.](docs/screens/sandbox.webp)](docs/screens/sandbox.webp)
+
+</details>
+
+*The game ran with a headless graphics adapter using the original C++ drawing code, font and artwork. Native SFML rendering may vary slightly.*
+
+[Project page](https://muhammad-zaid-folio.workspace-620377.chatgpt.site/projects/vault-heist) · [More projects](https://muhammad-zaid-folio.workspace-620377.chatgpt.site/projects)
 
 ## 1. Requirements
 * C++17 compiler (MSVC 2019+/Visual Studio, GCC 9+, Clang 10+)
